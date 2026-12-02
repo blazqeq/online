@@ -919,10 +919,10 @@
     function updateDropdownLabel() {
         const label = document.getElementById('serverDropdownLabel');
         if (selectedServer === 'all') {
-            label.textContent = `Alle servere (${allPlayers.length})`;
+            label.textContent = `Alle servere (${allPlayers.length} spillere)`;
         } else {
             const srv = serverList.find(s => s.name === selectedServer);
-            label.textContent = srv ? `${formatServerName(srv.name)} (${srv.count})` : formatServerName(selectedServer);
+            label.textContent = srv ? `${formatServerName(srv.name)} (${srv.count} spillere)` : formatServerName(selectedServer);
         }
     }
 
